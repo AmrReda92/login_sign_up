@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:practise_auth/home/cubit/home_cubit.dart';
+import 'package:practise_auth/home/widgets/category_horizontal_view.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -26,8 +27,17 @@ class HomeScreen extends StatelessWidget {
               );
             },
           )
-
       ),
+
+      body:  Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 12),
+        child: Column(
+          children: [
+            SizedBox(height: 30,),
+            CategoryHorizontalView(),
+          ],
+        ),
+      )
     );
   }
 }
